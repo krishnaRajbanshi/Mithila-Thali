@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply font-body bg-mithila-cream text-mithila-dark; }
+
+.pattern-bg {
+  background-image: radial-gradient(circle at 25px 25px, rgba(200,155,60,0.25) 2%, transparent 0%),
+    linear-gradient(135deg, rgba(122,31,42,0.08), rgba(233,120,29,0.08));
+  background-size: 50px 50px, cover;
+}
+
+.glass { @apply backdrop-blur-lg bg-white/70 dark:bg-black/40 border border-white/30; }
